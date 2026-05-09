@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - LOFT Work Lounge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive-fixes.css">
+
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header-wrapper">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="index.html" class="logo-link">
+                    <img src="images/loft-logo.png" alt="Loft logo" class="logo" width="120" height="50" fetchpriority="high">
+                </a>
+            </div>
+            <div class="header-center">
+                <ul class="header-menu">
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="pricing.html">Tarifs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="header-right">
+                <a href="menu.html" class="header-btn" id="menuBtn">Menu</a>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <a href="index.html" class="mobile-menu-logo">
+                <img src="images/loft-logo.png" alt="Loft logo" class="logo">
+            </a>
+            <button class="mobile-menu-close" id="mobileClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="mobile-nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="pricing.html">Tarifs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="menu.html">Menu</a></li>
+            </ul>
+        </div>
+        
+        <div class="mobile-lang">
+            <div class="mobile-lang-title">Langue</div>
+            <div class="mobile-lang-options">
+                <button class="mobile-lang-btn active" onclick="changeLanguage('fr')">FR</button>
+                <button class="mobile-lang-btn" onclick="changeLanguage('en')">EN</button>
+                <button class="mobile-lang-btn" onclick="changeLanguage('ar')">AR</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-up">Questions Fréquentes</h1>
+                <p class="hero-subtitle animate-fade-up" style="animation-delay: 0.2s;">Trouvez les réponses à vos questions les plus fréquentes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="faq-container">
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Faut-il réserver à l'avance ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Nous recommandons de réserver à l'avance pour garantir votre place, surtout pendant les périodes de pointe.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Peut-on venir sans réservation ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Oui, mais les places sont limitées et ne sont pas garanties si vous arrivez sans réservation.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Y a-t-il le Wi-Fi ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Oui, nous avons une connexion Internet fibre optique ultra rapide (200 Mbps) accessible à tous nos membres.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Quels sont les horaires ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Nous sommes ouverts tous les jours · 9h00 à 23h00.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Peut-on venir en équipe ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Absolument ! Nous proposons des espaces de travail pour les équipes et des salles de réunion adaptées.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Comment payer ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Nous acceptons les paiements par carte bancaire, espèces et mobile money.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Peut-on annuler une réservation ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Oui, vous pouvez annuler avec frais jusqu'à 24h avant votre réservation.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Y a-t-il des réduction pour les étudiants ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Oui, nous proposons des tarifs spéciaux pour les étudiants avec une carte étudiante.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Peut-on louer l'espace pour des événements ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Oui, nous louons l'espace pour des événements comme des conférences, des ateliers et des réunions.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Y a-t-il un parking ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Oui, nous avons un parking (service payant) pour nos membres.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Peut-on apporter sa nourriture ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Oui, vous pouvez apporter votre nourriture, mais nous recommandons de respecter l'ambiance et de ne pas utiliser d'aliments odorants.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Y a-t-il des zones pour les appels téléphoniques ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Oui, nous avons des zones spécifiques pour les appels téléphoniques pour ne pas déranger les autres membres.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2 class="scroll-animate">Vous N'avez Pas Trouvé Votre Réponse ?</h2>
+            <p class="scroll-animate">Contactez-nous pour toute question supplémentaire.</p>
+            <a href="contact.html" class="btn btn-primary scroll-animate">Nous Contacter</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <img src="images/loft-logo.png" alt="Loft Work Lounge">
+                    <p>L'espace coworking premium à Fès pour les professionnels exigeants.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/loft.worklounge?igsh=Nzl5Z29qOXVuOHFt" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@loft.work.lounge?_r=1&_t=ZS-94yvkrGGZuP" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col footer-links">
+                    <h3>Liens Rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="pricing.html">Tarifs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-contact">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>1 avenue Prince Héritier<br>Fès 30010, Maroc</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+212 5 35 00 00 00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>contact@loftworklounge.ma</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Recevez nos offres spéciales et actualités.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit">OK</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LOFT Work Lounge. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

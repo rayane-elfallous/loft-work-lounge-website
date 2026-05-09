@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOFT Work Lounge - Espace Coworking Premium à Fès</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive-fixes.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header-wrapper">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="index.html" class="logo-link">
+                    <img src="images/loft-logo.png" alt="Loft logo" class="logo" width="120" height="50" fetchpriority="high">
+                </a>
+            </div>
+            <div class="header-center">
+                <ul class="header-menu">
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="pricing.html">Tarifs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="header-right">
+                <a href="menu.html" class="header-btn" id="menuBtn">Menu</a>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Video Background -->
+    <section class="hero-video">
+        <video autoplay muted loop playsinline poster="img-loft/hero-background.jpg" preload="metadata">
+            <source src="videos/loft.mp4" type="video/mp4">
+        </video>
+        <div class="overlay" style="background: rgba(0, 0, 0, 0.65);"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">LOFT Work Lounge</h1>
+            <p class="hero-subtitle">L'espace coworking premium à Fès pour les professionnels exigeants.</p>
+            <div class="hero-buttons">
+                <a href="reservation.html" class="btn btn-primary">Réserver Maintenant</a>
+                <a href="about.html" class="btn btn-outline">Découvrir</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title scroll-animate">Pourquoi Choisir LOFT Work Lounge ?</h2>
+            <p class="section-subtitle scroll-animate">Découvrez ce qui fait de nous l'espace coworking référence à Fès</p>
+            <div class="features-grid">
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Horaires Flexibles</h3>
+                    <p>Ouvert tous les jours · 9h00 à 23h00</p>
+                </div>
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Communauté</h3>
+                    <p>Rejoignez nos événements et ateliers</p>
+                </div>
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Wi-Fi Ultra Rapide</h3>
+                    <p>200 Mbps fibre optique haute vitesse</p>
+                </div>
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Équipements Modernes</h3>
+                    <p>Imprimante, scanner et outils professionnels</p>
+                </div>
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>Boissons Incluses</h3>
+                    <p>Café, thé et eau minérale (service payant)</p>
+                </div>
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3>Confort Premium</h3>
+                    <p>Chaises ergonomiques et matériel de bureau</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-label">Équipements & Services</span>
+                <h2 class="section-title scroll-animate">Tout pour Votre Productivité</h2>
+                <p class="section-subtitle scroll-animate">Des infrastructures modernes et des services pensés pour les professionnels exigeants.</p>
+            </div>
+            <div class="services-showcase">
+                <div class="service-card-large scroll-animate">
+                    <div class="service-icon-box">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Connexion Haut Débit</h3>
+                        <p>Fibre optique 2Gbps pour un travail fluide sans interruption.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Réseau sécurisé</li>
+                            <li><i class="fas fa-check"></i> Connexion stable</li>
+                            <li><i class="fas fa-check"></i> Accès illimité</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card-large scroll-animate">
+                    <div class="service-icon-box">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Équipements Professionnels</h3>
+                        <p>Imprimante, scanner et tout le matériel dont vous avez besoin.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Imprimante couleurs</li>
+                            <li><i class="fas fa-check"></i> Scanner haute qualité</li>
+                            <li><i class="fas fa-check"></i> Payant selon usage</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card-large scroll-animate">
+                    <div class="service-icon-box">
+                        <i class="fas fa-temperature-low"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Confort Optimal</h3>
+                        <p>Climatisation centrale et éclairage naturel pour travailler dans les meilleures conditions.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Température régulée</li>
+                            <li><i class="fas fa-check"></i> Lumière naturelle</li>
+                            <li><i class="fas fa-check"></i> Espace silencieux</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="services-grid-compact">
+                <div class="service-card scroll-animate">
+                    <i class="fas fa-print"></i>
+                    <h3>Impression disponible</h3>
+                    <p>Service d'impression accessible.</p>
+                </div>
+                <div class="service-card scroll-animate">
+                    <i class="fas fa-wind"></i>
+                    <h3>Climatisation disponible</h3>
+                    <p>Un espace agréable toute l'année.</p>
+                </div>
+                <div class="service-card scroll-animate">
+                    <i class="fas fa-users"></i>
+                    <h3>Espace adapté aux groupes</h3>
+                    <p>Idéal pour les équipes et réunions.</p>
+                </div>
+                <div class="service-card scroll-animate">
+                    <i class="fas fa-clock"></i>
+                    <h3>Horaires flexibles</h3>
+                    <p>Ouvert tous les jours · 9h00 à 23h00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider">
+        <div class="divider-line"></div>
+    </div>
+
+    <!-- Menu / Drinks Section -->
+    <section class="home-menu">
+        <div class="container">
+            <div class="home-menu-header">
+                <span class="section-label">Boissons & Consommations</span>
+                <h2 class="section-title scroll-animate">Notre Carte</h2>
+                <p class="section-subtitle scroll-animate">Découvrez notre sélection de boissons pour accompagner votre session de travail.</p>
+            </div>
+            
+            <div class="home-menu-grid">
+                <!-- Coffee -->
+                <div class="home-menu-category">
+                    <h3 class="home-category-title">
+                        <i class="fas fa-coffee"></i>
+                        Coffee
+                    </h3>
+                    <div class="home-menu-items">
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Espresso</span>
+                            <span class="home-price-tag">M: 10dh</span>
+                        </div>
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Espresso aromatisé</span>
+                            <span class="home-price-tag">M: 15dh</span>
+                        </div>
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Americano</span>
+                            <span class="home-price-tag">M: 7dh / L: 10dh</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Latte -->
+                <div class="home-menu-category">
+                    <h3 class="home-category-title">
+                        <i class="fas fa-mug-hot"></i>
+                        Latte
+                    </h3>
+                    <div class="home-menu-items">
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Latte</span>
+                            <span class="home-price-tag">M: 13dh / L: 17dh</span>
+                        </div>
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Latte Caramel</span>
+                            <span class="home-price-tag">M: 15dh / L: 20dh</span>
+                        </div>
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Latte Chocolat</span>
+                            <span class="home-price-tag">M: 15dh / L: 20dh</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Matcha -->
+                <div class="home-menu-category">
+                    <h3 class="home-category-title">
+                        <i class="fas fa-leaf"></i>
+                        Matcha
+                    </h3>
+                    <div class="home-menu-items">
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Matcha</span>
+                            <span class="home-price-tag">M: 15dh / L: 20dh</span>
+                        </div>
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Matcha Caramel</span>
+                            <span class="home-price-tag">M: 17dh / L: 22dh</span>
+                        </div>
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Matcha Framboise</span>
+                            <span class="home-price-tag">M: 17dh / L: 22dh</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Autre -->
+                <div class="home-menu-category">
+                    <h3 class="home-category-title">
+                        <i class="fas fa-glass-cheers"></i>
+                        Autre
+                    </h3>
+                    <div class="home-menu-items">
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Infusions</span>
+                            <span class="home-price-tag">5dh</span>
+                        </div>
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Monster Energy</span>
+                            <span class="home-price-tag">25dh</span>
+                        </div>
+                        <div class="home-menu-item">
+                            <span class="home-drink-name">Eau 50cl</span>
+                            <span class="home-price-tag">6dh</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-menu-cta">
+                <a href="menu.html" class="btn btn-outline">Voir la carte complète</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-container">
+            <div class="cta-content">
+                <h2>Découvrez Loft Work Lounge</h2>
+                <p>Un espace de coworking moderne, élégant et inspirant, conçu pour les professionnels, entrepreneurs et créateurs à Fès.</p>
+                <a href="contact.html" class="btn btn-cta">Nous contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <img src="images/loft-logo.png" alt="Loft Work Lounge">
+                    <p>L'espace coworking premium à Fès pour les professionnels exigeants.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/loft.worklounge?igsh=Nzl5Z29qOXVuOHFt" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@loft.work.lounge?_r=1&_t=ZS-94yvkrGGZuP" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col footer-links">
+                    <h3>Liens Rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="pricing.html">Tarifs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-contact">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>1 avenue Prince Héritier<br>Fès 30010, Maroc</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+212 5 35 00 00 00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>contact@loftworklounge.ma</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Recevez nos offres spéciales et actualités.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit">OK</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LOFT Work Lounge. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

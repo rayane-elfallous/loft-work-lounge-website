@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - LOFT Work Lounge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive-fixes.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header-wrapper">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="index.html" class="logo-link">
+                    <img src="../images/loft-logo.png" alt="Loft logo" class="logo" width="120" height="50" fetchpriority="high">
+                </a>
+            </div>
+            <div class="header-center">
+                <ul class="header-menu">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="pricing.html" class="active">Pricing</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="header-right">
+                <a href="menu.html" class="header-btn" id="menuBtn">Menu</a>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <a href="index.html" class="mobile-menu-logo">
+                <img src="../images/loft-logo.png" alt="Loft logo" class="logo">
+            </a>
+            <button class="mobile-menu-close" id="mobileClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="mobile-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="pricing.html" class="active">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+                <li><a href="menu.html">Menu</a></li>
+            </ul>
+        </div>
+        
+        <div class="mobile-lang">
+            <div class="mobile-lang-title">Language</div>
+            <div class="mobile-lang-options">
+                <button class="mobile-lang-btn" onclick="changeLanguage('fr')">FR</button>
+                <button class="mobile-lang-btn active" onclick="changeLanguage('en')">EN</button>
+                <button class="mobile-lang-btn" onclick="changeLanguage('ar')">AR</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-up">Our Pricing</h1>
+                <p class="hero-subtitle animate-fade-up" style="animation-delay: 0.2s;">Plans tailored to your work and productivity needs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" style="padding: 80px 20px; background: #FAF7F0;">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center; font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.6rem, 3vw, 2.4rem); color: #1F3D2B; margin-bottom: 12px;">Our Pricing</h2>
+            <p style="text-align: center; color: #333; opacity: 0.8; max-width: 500px; margin: 0 auto 45px;">Simple and transparent pricing to access a premium workspace.</p>
+            <div class="pricing-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; max-width: 750px; margin: 0 auto;">
+                <div class="pricing-card" style="background: #fff; border-radius: 16px; padding: 35px 28px; text-align: center; transition: all 0.4s ease; border: 2px solid transparent;">
+                    <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; color: #1F3D2B; margin-bottom: 8px; font-weight: 600;">Half Day</h3>
+                    <div class="price" style="font-family: 'Space Grotesk', sans-serif; font-size: 3rem; font-weight: 700; color: #1F3D2B; margin-bottom: 4px;">20 DH</div>
+                    <p class="duration" style="font-size: 0.95rem; color: #333; opacity: 0.7; margin-bottom: 20px;">5 hours</p>
+                    <ul class="features-list" style="list-style: none; padding: 0; margin: 0 0 24px; text-align: left;">
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Workspace</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> High-speed Wi-Fi</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Air conditioning</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Natural light</li>
+                        <li style="padding: 8px 0; font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Power outlet</li>
+                    </ul>
+                    <a href="menu.html" class="btn btn-outline" style="display: inline-block; padding: 12px 28px; border: 2px solid #1F3D2B; color: #1F3D2B; text-decoration: none; border-radius: 8px; font-weight: 600; transition: all 0.3s;">View our menu</a>
+                </div>
+                <div class="pricing-card featured" style="background: #fff; border-radius: 16px; padding: 35px 28px; text-align: center; transition: all 0.4s ease; border: 2px solid #C9A962; position: relative;">
+                    <div style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: #C9A962; color: #0D1F16; padding: 5px 16px; border-radius: 20px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase;">Recommended</div>
+                    <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; color: #1F3D2B; margin-bottom: 8px; font-weight: 600; margin-top: 8px;">Full Day</h3>
+                    <div class="price" style="font-family: 'Space Grotesk', sans-serif; font-size: 3rem; font-weight: 700; color: #1F3D2B; margin-bottom: 4px;">30 DH</div>
+                    <p class="duration" style="font-size: 0.95rem; color: #333; opacity: 0.7; margin-bottom: 20px;">All day long</p>
+                    <ul class="features-list" style="list-style: none; padding: 0; margin: 0 0 24px; text-align: left;">
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Everything included</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> All-day access</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> High-speed Wi-Fi</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Air conditioning</li>
+                        <li style="padding: 8px 0; font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Natural light</li>
+                    </ul>
+                    <a href="menu.html" class="btn btn-primary" style="display: inline-block; padding: 12px 28px; background: #1F3D2B; color: #fff; text-decoration: none; border-radius: 8px; font-weight: 600; transition: all 0.3s;">View our menu</a>
+                </div>
+            </div>
+            <p style="text-align: center; font-size: 0.9rem; color: #333; opacity: 0.7; margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(0,0,0,0.08);">Drinks are not included. <a href="menu.html" style="color: #1F3D2B; font-weight: 600;">View the menu</a></p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title scroll-animate">Why Choose LOFT Work Lounge?</h2>
+            <p class="section-subtitle scroll-animate">Discover what makes us the reference coworking space in Fes</p>
+            <div class="features-grid">
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Flexible Hours</h3>
+                    <p>Online booking and modification (paid service)</p>
+                </div>
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community</h3>
+                    <p>Join our events and workshops</p>
+                </div>
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Ultra Fast Wi-Fi</h3>
+                    <p>200 Mbps high-speed fiber optic</p>
+                </div>
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Modern Equipment</h3>
+                    <p>Printer, scanner and professional tools</p>
+                </div>
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>Drinks Included</h3>
+                    <p>Coffee, tea and mineral water (paid service)</p>
+                </div>
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3>Premium Comfort</h3>
+                    <p>Ergonomic chairs and office equipment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" style="padding: 80px 20px; background: #fff;">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center; font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.6rem, 3vw, 2.4rem); color: #1F3D2B; margin-bottom: 12px;">Frequently Asked Questions</h2>
+            <p style="text-align: center; color: #333; opacity: 0.8; max-width: 500px; margin: 0 auto 45px;">Find answers to the most common questions about our services.</p>
+            
+            <div class="faq-grid" style="max-width: 800px; margin: 0 auto;">
+                <div class="faq-item" style="background: #FAF7F0; border-radius: 12px; padding: 24px; margin-bottom: 16px;">
+                    <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; color: #1F3D2B; margin-bottom: 10px;">Can I cancel or modify my reservation?</h3>
+                    <p style="color: #333; opacity: 0.85; line-height: 1.6;">Yes, you can modify or cancel your reservation online. Please note that modification is a paid service.</p>
+                </div>
+                <div class="faq-item" style="background: #FAF7F0; border-radius: 12px; padding: 24px; margin-bottom: 16px;">
+                    <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; color: #1F3D2B; margin-bottom: 10px;">Are drinks included in the price?</h3>
+                    <p style="color: #333; opacity: 0.85; line-height: 1.6;">Drinks are not included in the workspace pricing. You can order from our menu of coffees, teas and other beverages.</p>
+                </div>
+                <div class="faq-item" style="background: #FAF7F0; border-radius: 12px; padding: 24px; margin-bottom: 16px;">
+                    <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; color: #1F3D2B; margin-bottom: 10px;">What are the opening hours?</h3>
+                    <p style="color: #333; opacity: 0.85; line-height: 1.6;">We are open every day from 9am to 11pm, including weekends and holidays.</p>
+                </div>
+                <div class="faq-item" style="background: #FAF7F0; border-radius: 12px; padding: 24px; margin-bottom: 16px;">
+                    <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; color: #1F3D2B; margin-bottom: 10px;">Is there parking available?</h3>
+                    <p style="color: #333; opacity: 0.85; line-height: 1.6;">Yes, there is public parking available near our location. Street parking is also available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-container">
+            <div class="cta-content">
+                <h2>Ready to work in style?</h2>
+                <p>Book your workspace today and discover the LOFT Work Lounge experience.</p>
+                <a href="contact.html" class="btn btn-cta">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <img src="../images/loft-logo.png" alt="Loft Work Lounge">
+                    <p>The premium coworking space in Fes for demanding professionals.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/loft.worklounge?igsh=Nzl5Z29qOXVuOHFt" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@loft.work.lounge?_r=1&_t=ZS-94yvkrGGZuP" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-contact">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>1 Prince Héritier Avenue<br>Fes 30010, Morocco</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+212 5 35 00 00 00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>contact@loftworklounge.ma</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Receive our special offers and news.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">OK</button>
+                    </form>
+                </div>
+                <div class="footer-col footer-lang">
+                    <h3>Language</h3>
+                    <div class="lang-links">
+                        <a href="../pricing.html">FR</a>
+                        <a href="pricing.html" class="lang-active">EN</a>
+                        <a href="../ar/pricing.html">AR</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LOFT Work Lounge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - LOFT Work Lounge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive-fixes.css">
+
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header-wrapper">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="index.html" class="logo-link">
+                    <img src="images/loft-logo.png" alt="Loft logo" class="logo" width="120" height="50" fetchpriority="high">
+                </a>
+            </div>
+            <div class="header-center">
+                <ul class="header-menu">
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="pricing.html">Tarifs</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="header-right">
+                <a href="menu.html" class="header-btn" id="menuBtn">Menu</a>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <a href="index.html" class="mobile-menu-logo">
+                <img src="images/loft-logo.png" alt="Loft logo" class="logo">
+            </a>
+            <button class="mobile-menu-close" id="mobileClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="mobile-nav">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="pricing.html">Tarifs</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="menu.html">Menu</a></li>
+            </ul>
+        </div>
+        
+        <div class="mobile-lang">
+            <div class="mobile-lang-title">Langue</div>
+            <div class="mobile-lang-options">
+                <button class="mobile-lang-btn active" onclick="changeLanguage('fr')">FR</button>
+                <button class="mobile-lang-btn" onclick="changeLanguage('en')">EN</button>
+                <button class="mobile-lang-btn" onclick="changeLanguage('ar')">AR</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-up">Contactez-Nous</h1>
+                <p class="hero-subtitle animate-fade-up" style="animation-delay: 0.2s;">Nous sommes là pour répondre à vos questions et vous aider à démarrer.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info scroll-animate">
+                    <div class="contact-details">
+                        <h3>Informations de Contact</h3>
+                        <div class="contact-item" id="contact-address">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>1 avenue le prince héritier<br>Fès 30010</p>
+                            </div>
+                        </div>
+                        <div class="contact-item" id="contact-phone">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+212 5 35 00 00 00</p>
+                            </div>
+                        </div>
+                        <div class="contact-item" id="contact-email">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>contact@loftworklounge.ma</p>
+                            </div>
+                        </div>
+                        <div class="contact-item" id="contact-status">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Statut</h4>
+                                <p class="opening-status">Ouvert · 9h00 à 23h00</p>
+                            </div>
+                        </div>
+                        <div class="contact-item" id="contact-hours">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <h4>Horaires</h4>
+                                <p>Ouvert tous les jours · 9h00 à 23h00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/loft.worklounge?igsh=Nzl5Z29qOXVuOHFt" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@loft.work.lounge?_r=1&_t=ZS-94yvkrGGZuP" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-container scroll-animate">
+                    <h3>Envoyez-Nous un Message</h3>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Nom Complet *</label>
+                            <input type="text" id="name" name="name" class="form-input" required placeholder="Votre nom complet">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" id="email" name="email" class="form-input" required placeholder="votre@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Sujet *</label>
+                            <select id="subject" name="subject" class="form-select" required>
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="reservation">Réservation</option>
+                                <option value="information">Demande d'information</option>
+                                <option value="complaint">Réclamation</option>
+                                <option value="partner">Partenariat</option>
+                                <option value="other">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" name="message" class="form-textarea" rows="6" required placeholder="Votre message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Envoyer le Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title scroll-animate">Notre Localisation</h2>
+            <div class="map-link-container scroll-animate">
+                <div class="map-link-content">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="map-link-text">
+                        <h3>LOFT Work Lounge</h3>
+                        <p>1 avenue Prince Héritier, Fès 30010, Maroc</p>
+                    </div>
+                    <a href="https://maps.app.goo.gl/DL3zuLth1PDS33hZA" target="_blank" rel="noopener" class="map-link-btn">
+                        <i class="fas fa-external-link-alt"></i>
+                        Nous localiser
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .map-link-container {
+            background: #fff;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .map-link-content {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+        .map-link-content > i {
+            font-size: 48px;
+            color: #1F3D2B;
+            flex-shrink: 0;
+        }
+        .map-link-text {
+            flex: 1;
+            min-width: 200px;
+        }
+        .map-link-text h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.25rem;
+            color: #1F3D2B;
+            margin-bottom: 5px;
+        }
+        .map-link-text p {
+            color: #666;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+        .map-link-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 28px;
+            background: #1F3D2B;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+        }
+        .map-link-btn:hover {
+            background: #2d503d;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(31,61,43,0.3);
+        }
+        .map-link-btn i {
+            font-size: 0.85rem;
+        }
+        @media (max-width: 600px) {
+            .map-link-container {
+                padding: 25px;
+            }
+            .map-link-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .map-link-text {
+                width: 100%;
+            }
+            .map-link-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title scroll-animate">Questions Fréquentes</h2>
+            <div class="faq-container">
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Comment puis-je contacter le support ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Vous pouvez nous contacter par téléphone au +212 5 35 00 00 00, par email à contact@loftworklounge.ma ou via le formulaire ci-dessus.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Est-ce que vous offrez des visites guidées ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Oui, nous offrons des visites guidées à votre convenance. Contactez-nous pour réserver un rendez-vous.
+                    </div>
+                </div>
+                <div class="faq-item scroll-animate">
+                    <div class="faq-question">
+                        <span>Peut-on louer l'espace pour des événements ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Oui, nous louons l'espace pour des événements comme des conférences, des ateliers et des réunions. Contactez-nous pour plus de détails.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-container">
+            <div class="cta-content">
+                <h2>Découvrez Loft Work Lounge</h2>
+                <p>Un espace de coworking moderne, élégant et inspirant, conçu pour les professionnels, entrepreneurs et créateurs à Fès.</p>
+                <a href="contact.html" class="btn btn-cta">Nous contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <img src="images/loft-logo.png" alt="Loft Work Lounge">
+                    <p>L'espace coworking premium à Fès pour les professionnels exigeants.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/loft.worklounge?igsh=Nzl5Z29qOXVuOHFt" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@loft.work.lounge?_r=1&_t=ZS-94yvkrGGZuP" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col footer-links">
+                    <h3>Liens Rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="pricing.html">Tarifs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-contact">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>1 avenue Prince Héritier<br>Fès 30010, Maroc</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+212 5 35 00 00 00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>contact@loftworklounge.ma</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Recevez nos offres spéciales et actualités.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit">OK</button>
+                    </form>
+                </div>
+                <div class="footer-col footer-lang">
+                    <h3>Langue</h3>
+                    <div class="lang-links">
+                        <a href="contact.html" class="lang-active">FR</a>
+                        <a href="en/contact.html">EN</a>
+                        <a href="ar/contact.html">AR</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LOFT Work Lounge. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

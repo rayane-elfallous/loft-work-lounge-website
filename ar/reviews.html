@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آراء العملاء - لوفت ورك لاونج</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive-fixes.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header-wrapper">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="index.html" class="logo-link">
+                    <img src="../images/loft-logo.png" alt="شعار لوفت" class="logo" width="120" height="50" fetchpriority="high">
+                </a>
+            </div>
+            
+            <nav class="header-nav">
+                <ul class="header-menu">
+                    <li><a href="about.html">عناصر</a></li>
+                    <li><a href="pricing.html">الأسعار</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-right">
+                <div class="header-lang">
+                    <span class="header-lang-current">AR <span class="header-lang-arrow">▼</span></span>
+                    <div class="header-lang-dropdown">
+                        <a href="../reviews.html" class="header-lang-option">FR</a>
+                        <a href="../en/reviews.html" class="header-lang-option">EN</a>
+                    </div>
+                </div>
+                <a href="menu.html" class="header-btn" id="menuBtn">القائمة</a>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <a href="index.html" class="mobile-menu-logo">
+                <img src="../images/loft-logo.png" alt="شعار لوفت" class="logo">
+            </a>
+            <button class="mobile-menu-close" id="mobileClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="mobile-nav">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عناصر</a></li>
+                <li><a href="pricing.html">الأسعار</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li><a href="reservation.html">الحجز</a></li>
+                <li><a href="menu.html">القائمة</a></li>
+            </ul>
+        </div>
+        
+        <div class="mobile-lang">
+            <div class="mobile-lang-title">اللغة</div>
+            <div class="mobile-lang-options">
+                <button class="mobile-lang-btn" onclick="changeLanguage('fr')">FR</button>
+                <button class="mobile-lang-btn" onclick="changeLanguage('en')">EN</button>
+                <button class="mobile-lang-btn active" onclick="changeLanguage('ar')">AR</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-up">آراء العملاء</h1>
+                <p class="hero-subtitle animate-fade-up" style="animation-delay: 0.2s;">اكتشف ما يقوله أعضاء لوفت ورك لاونج.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <div class="reviews-grid">
+                <div class="review-card scroll-animate">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <i class="fas fa-quote-left"></i>
+                    <p class="review-text">المكان المثالي للعمل في هدوء تام. الإنترنت سريع جداً والموظفون جداً welcomes.</p>
+                    <div class="reviewer">
+                        <div class="avatar">ام</div>
+                        <div class="reviewer-info">
+                            <h4>أحمد م.</h4>
+                            <p>رائد أعمال</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card scroll-animate">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <i class="fas fa-quote-left"></i>
+                    <p class="review-text">مثالي للتركيز. الضوء الطبيعي والهواء الهادئ يساعدان كثيراً في إنتاجيتي.</p>
+                    <div class="reviewer">
+                        <div class="avatar">سل</div>
+                        <div class="reviewer-info">
+                            <h4>سارة ل.</h4>
+                            <p>عمل حر</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card scroll-animate">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <i class="fas fa-quote-left"></i>
+                    <p class="review-text">مساحة عمل مشترك ممتازة. المعدات ذات جودة والبيئة جداً مهنية.</p>
+                    <div class="reviewer">
+                        <div class="avatar">كب</div>
+                        <div class="reviewer-info">
+                            <h4>كريم ب.</h4>
+                            <p>مطور</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item scroll-animate">
+                    <h3>+500</h3>
+                    <p>أعضاء نشطون</p>
+                </div>
+                <div class="stat-item scroll-animate">
+                    <h3>100%</h3>
+                    <p>رضا العملاء</p>
+                </div>
+                <div class="stat-item scroll-animate">
+                    <h3>24/7</h3>
+                    <p>وصول</p>
+                </div>
+                <div class="stat-item scroll-animate">
+                    <h3>+10</h3>
+                    <p>سنوات خبرة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2 class="scroll-animate">مستعد لاكتشاف لوفت ورك لاونج؟</h2>
+            <p class="scroll-animate">احجز تجربتك واستمتع بمساحتنا.</p>
+            <a href="reservation.html" class="btn btn-primary scroll-animate">احجز الآن</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <img src="../images/loft-logo.png" alt="لوفت ورك لاونج">
+                    <p>مساحة العمل المشترك الفاخرة في فاس للمهنيين المتطلبين.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/loft.worklounge?igsh=Nzl5Z29qOXVuOHFt" target="_blank" rel="noopener noreferrer" aria-label="إنستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@loft.work.lounge?_r=1&_t=ZS-94yvkrGGZuP" target="_blank" rel="noopener noreferrer" aria-label="تيك توك"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عناصر</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="pricing.html">الأسعار</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-contact">
+                    <h3>معلومات الاتصال</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>1 شارع الأمير الموري<br>فاس 30010، المغرب</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+212 5 35 00 00 00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>contact@loftworklounge.ma</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-newsletter">
+                    <h3>النشرة الإخبارية</h3>
+                    <p>استلم عروضنا الخاصة والأخبار.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                        <button type="submit">موافق</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 لوفت ورك لاونج. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+</body>
+</html>
