@@ -40,4 +40,4 @@ Aucune installation : ouvrir `index.html` dans un navigateur, ou utiliser l'exte
 
 ## Auteur
 
-[Rayane Elfallous](https://github.com/arrayaneelfallous), étudiant en ingénierie informatique
+[Rayane Elfallous](https://github.com/rayane-elfallous), étudiant en ingénierie informatique
