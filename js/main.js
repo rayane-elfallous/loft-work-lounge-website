@@ -1096,20 +1096,6 @@ function updateOpeningStatus() {
     });
 }
  
-      /* ===== Handle Logo Click ===== */
-      function handleLogoClick(event) {
-          event.preventDefault();
-          
-          const correctPassword = 'admin123'; // Mot de passe administrateur
-          const password = prompt('Veuillez entrer le mot de passe administrateur :');
-          
-          if (password === correctPassword) {
-              window.location.href = 'pos.html'; // Redirection vers la page admin
-          } else if (password !== null) {
-              alert('Mot de passe incorrect !');
-          }
-      }
-      
       /* ===== Initialize ===== */
       function initializePage() {
           // Enhanced scroll animations with staggered effects
