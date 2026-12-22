@@ -10,8 +10,23 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive-fixes.css">
+<style>
+body::before {
+    content: "7J/7";
+    position: fixed;
+    bottom: 2%;
+    right: -2%;
+    font-family: 'Syne', sans-serif;
+    font-size: 28vw;
+    font-weight: 800;
+    color: rgba(212, 175, 55, 0.02);
+    z-index: -1;
+    pointer-events: none;
+    letter-spacing: -10px;
+}
+</style>
 </head>
-<body>
+<body class="page-minimal-hero">
     <!-- Navigation -->
     <header class="header-wrapper">
         <div class="header-container">
@@ -23,7 +38,7 @@
             
             <div class="header-center">
                 <ul class="header-menu">
-                    <li><a href="about.html">عناصر</a></li>
+                    <li><a href="about.html">من نحن</a></li>
                     <li><a href="pricing.html">الأسعار</a></li>
                     <li><a href="contact.html" class="active">اتصل بنا</a></li>
                 </ul>
@@ -58,7 +73,7 @@
         <div class="mobile-nav">
             <ul>
                 <li><a href="index.html">الرئيسية</a></li>
-                <li><a href="about.html">عناصر</a></li>
+                <li><a href="about.html">من نحن</a></li>
                 <li><a href="pricing.html">الأسعار</a></li>
                 <li><a href="contact.html" class="active">اتصل بنا</a></li>
                 <li><a href="reservation.html">الحجز</a></li>
@@ -76,14 +91,12 @@
         </div>
     </div>
 
-    <!-- Hero Section -->
+<!-- Hero Section -->
     <section class="hero">
         <div class="overlay"></div>
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title animate-fade-up">اتصل بنا</h1>
-                <p class="hero-subtitle animate-fade-up" style="animation-delay: 0.2s;">نحن هنا للرد على أسئلتك ومساعدتك على البدء.</p>
-            </div>
+        <div class="hero-content">
+            <span class="badge-dispo">اتصل بنا</span>
+            <h1 class="hero-title">اتصل بنا</h1>
         </div>
     </section>
 
@@ -98,21 +111,14 @@
                             <i class="fas fa-map-marker-alt"></i>
                             <div>
                                 <h4>العنوان</h4>
-                                <p>1 شارع الأمير الموري<br>فاس 30010</p>
-                            </div>
-                        </div>
-                        <div class="contact-item" id="contact-phone">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>الهاتف</h4>
-                                <p>+212 5 35 00 00 00</p>
+                                <p>1 شارع ولي العهد<br>فاس 30010</p>
                             </div>
                         </div>
                         <div class="contact-item" id="contact-email">
                             <i class="fas fa-envelope"></i>
                             <div>
                                 <h4>البريد الإلكتروني</h4>
-                                <p>contact@loftworklounge.ma</p>
+                                <p>loftworklounge@gmail.com</p>
                             </div>
                         </div>
                         <div class="contact-item" id="contact-status">
@@ -177,7 +183,7 @@
                     <i class="fas fa-map-marker-alt"></i>
                     <div class="map-link-text">
                         <h3>لوفت ورك لاونج</h3>
-                        <p>1 شارع الأمير الموري، فاس 30010، المغرب</p>
+                        <p>1 شارع ولي العهد، فاس 30010، المغرب</p>
                     </div>
                     <a href="https://maps.app.goo.gl/DL3zuLth1PDS33hZA" target="_blank" rel="noopener" class="map-link-btn">
                         <i class="fas fa-external-link-alt"></i>
@@ -257,7 +263,7 @@
                     <h3>روابط سريعة</h3>
                     <ul>
                         <li><a href="index.html">الرئيسية</a></li>
-                        <li><a href="about.html">عناصر</a></li>
+                        <li><a href="about.html">من نحن</a></li>
                         <li><a href="services.html">الخدمات</a></li>
                         <li><a href="pricing.html">الأسعار</a></li>
                         <li><a href="contact.html">اتصل بنا</a></li>
@@ -268,15 +274,11 @@
                     <ul>
                         <li>
                             <i class="fas fa-map-marker-alt"></i>
-                            <span>1 شارع الأمير الموري<br>فاس 30010، المغرب</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-phone"></i>
-                            <span>+212 5 35 00 00 00</span>
+                            <span>1 شارع ولي العهد<br>فاس 30010، المغرب</span>
                         </li>
                         <li>
                             <i class="fas fa-envelope"></i>
-                            <span>contact@loftworklounge.ma</span>
+                            <span>loftworklounge@gmail.com</span>
                         </li>
                     </ul>
                 </div>
@@ -299,6 +301,7 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 لوفت ورك لاونج. جميع الحقوق محفوظة.</p>
+                <p class="signature">Architecture & Code by R. Elfallous (Engineering Student)</p>
             </div>
         </div>
     </footer>

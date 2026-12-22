@@ -3,7 +3,16 @@
 document.addEventListener('DOMContentLoaded', function() {
     const header = document.querySelector('.header-wrapper');
     const hamburger = document.getElementById('hamburger');
-    
+
+    // Langue de la page, lue dans <html lang="...">
+    const pageLang = ['fr', 'en', 'ar'].includes(document.documentElement.lang) ? document.documentElement.lang : 'fr';
+    const siteRoot = pageLang === 'fr' ? '' : '../';
+    const menuLabels = {
+        fr: { close: 'Fermer le menu', home: 'Accueil', about: 'À propos', prices: 'Tarifs', contact: 'Contact', menu: 'Menu' },
+        en: { close: 'Close menu', home: 'Home', about: 'About', prices: 'Pricing', contact: 'Contact', menu: 'Menu' },
+        ar: { close: 'إغلاق القائمة', home: 'الرئيسية', about: 'من نحن', prices: 'الأسعار', contact: 'اتصل بنا', menu: 'القائمة' }
+    }[pageLang];
+
     // Check if mobile
     const isMobile = window.innerWidth <= 820;
     
@@ -13,21 +22,21 @@ document.addEventListener('DOMContentLoaded', function() {
         const mobileMenu = document.createElement('div');
         mobileMenu.className = 'mobile-menu';
         mobileMenu.innerHTML = `
-            <button class="mobile-menu-close" aria-label="Fermer le menu"></button>
+            <button class="mobile-menu-close" aria-label="${menuLabels.close}"></button>
             <div class="mobile-menu-content">
                 <nav class="mobile-menu-nav">
                     <ul>
-                        <li><a href="index.html">Accueil</a></li>
-                        <li><a href="about.html">À propos</a></li>
-                        <li><a href="pricing.html">Tarifs</a></li>
-                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="index.html">${menuLabels.home}</a></li>
+                        <li><a href="about.html">${menuLabels.about}</a></li>
+                        <li><a href="pricing.html">${menuLabels.prices}</a></li>
+                        <li><a href="contact.html">${menuLabels.contact}</a></li>
                     </ul>
                 </nav>
-                <a href="menu.html" class="menu-btn">Menu</a>
+                <a href="menu.html" class="menu-btn">${menuLabels.menu}</a>
                 <div class="mobile-menu-lang">
-                    <a href="../index.html">FR</a>
-                    <a href="../en/index.html">EN</a>
-                    <a href="../ar/index.html">AR</a>
+                    <a href="${siteRoot}index.html">FR</a>
+                    <a href="${siteRoot}en/index.html">EN</a>
+                    <a href="${siteRoot}ar/index.html">AR</a>
                 </div>
             </div>
         `;
@@ -137,23 +146,47 @@ document.addEventListener('DOMContentLoaded', function() {
     });
     
     /* ===== Form Submission Handling ===== */
-    const forms = document.querySelectorAll('form');
+    // Le formulaire prépare un e-mail adressé au Loft : le visiteur n'a plus qu'à appuyer sur « Envoyer ».
+    const LOFT_EMAIL = 'loftworklounge@gmail.com';
+    const formTexts = {
+        fr: {
+            notice: 'Votre application e-mail va s\'ouvrir avec le message prêt. Appuyez sur « Envoyer » pour nous le transmettre.\n\nSi rien ne s\'ouvre, écrivez-nous à ' + LOFT_EMAIL,
+            newsletterSubject: 'Inscription à la newsletter',
+            newsletterBody: 'Bonjour, je souhaite recevoir votre newsletter à cette adresse : '
+        },
+        en: {
+            notice: 'Your email app will open with the message ready. Press "Send" to deliver it to us.\n\nIf nothing opens, write to us at ' + LOFT_EMAIL,
+            newsletterSubject: 'Newsletter subscription',
+            newsletterBody: 'Hello, I would like to receive your newsletter at this address: '
+        },
+        ar: {
+            notice: 'سيفتح تطبيق البريد الإلكتروني والرسالة جاهزة. اضغط على «إرسال» لتصل إلينا.\n\nإذا لم يفتح شيء، راسلنا على ' + LOFT_EMAIL,
+            newsletterSubject: 'الاشتراك في النشرة الإخبارية',
+            newsletterBody: 'مرحباً، أرغب في استلام نشرتكم الإخبارية على هذا العنوان: '
+        }
+    }[pageLang];
+
+    const forms = document.querySelectorAll('.contact-form, .newsletter-form');
     forms.forEach(form => {
         form.addEventListener('submit', function(e) {
             e.preventDefault();
-            
-            // Check if it's the newsletter form
+
+            let subject, body;
             if (this.classList.contains('newsletter-form')) {
-                const email = this.querySelector('input[type="email"]').value;
-                if (email) {
-                    alert('Merci pour votre abonnement!');
-                    this.reset();
-                }
+                subject = formTexts.newsletterSubject;
+                body = formTexts.newsletterBody + this.querySelector('input[type="email"]').value;
             } else {
-                // For reservation form
-                alert('Merci pour votre réservation! Nous vous contacterons bientôt.');
-                this.reset();
+                const topic = this.querySelector('#subject');
+                subject = topic.options[topic.selectedIndex].text + ' - ' + this.querySelector('#name').value;
+                body = this.querySelector('#message').value + '\r\n\r\n' +
+                       this.querySelector('#name').value + '\r\n' +
+                       this.querySelector('#email').value;
             }
+
+            alert(formTexts.notice);
+            window.location.href = 'mailto:' + LOFT_EMAIL +
+                '?subject=' + encodeURIComponent(subject) +
+                '&body=' + encodeURIComponent(body);
         });
     });
     
@@ -352,8 +385,7 @@ const translations = {
         contactSubtitle: 'Nous sommes là pour répondre à vos questions et vous aider à démarrer.',
         contactInfo: 'Informations de Contact',
         address: '1 avenue le prince héritier<br>Fès 30010',
-        phone: '+212 5 35 00 00 00',
-        email: 'contact@loftworklounge.ma',
+        email: 'loftworklounge@gmail.com',
         emailLabel: 'Email',
         status: 'Statut',
         hours: 'Horaires',
@@ -370,7 +402,7 @@ const translations = {
         // FAQ Section
         faqTitle: 'Questions Fréquentes',
         faq1: 'Comment puis-je contacter le support ?',
-        faq1Answer: 'Vous pouvez nous contacter par téléphone au +212 5 35 00 00 00, par email à contact@loftworklounge.ma ou via le formulaire ci-dessus.',
+        faq1Answer: 'Vous pouvez nous contacter par email à loftworklounge@gmail.com ou via le formulaire ci-dessus.',
         faq2: 'Est-ce que vous offrez des visites guidées ?',
         faq2Answer: 'Oui, nous offrons des visites guidées à votre convenance. Contactez-nous pour réserver un rendez-vous.',
         faq3: 'Peut-on louer l\'espace pour des événements ?',
@@ -388,7 +420,7 @@ const translations = {
         newsletterText: 'Abonnez-vous pour recevoir nos offres spéciales et actualités.',
         newsletterPlaceholder: 'Votre email',
         subscribeButton: 'S\'abonner',
-        copyright: '© 2024 LOFT Work Lounge. Tous droits réservés.',
+        copyright: '© 2026 LOFT Work Lounge. Tous droits réservés.',
         
         // Map Section
         locationTitle: 'Notre Localisation',
@@ -480,8 +512,7 @@ const translations = {
         contactSubtitle: 'We are here to answer your questions and help you get started.',
         contactInfo: 'Contact Information',
         address: '1 avenue le prince héritier<br>Fes 30010',
-        phone: '+212 5 35 00 00 00',
-        email: 'contact@loftworklounge.ma',
+        email: 'loftworklounge@gmail.com',
         emailLabel: 'Email',
         status: 'Status',
         hours: 'Hours',
@@ -498,7 +529,7 @@ const translations = {
         // FAQ Section
         faqTitle: 'Frequently Asked Questions',
         faq1: 'How can I contact support?',
-        faq1Answer: 'You can contact us by phone at +212 5 35 00 00 00, by email at contact@loftworklounge.ma or via the form above.',
+        faq1Answer: 'You can contact us by email at loftworklounge@gmail.com or via the form above.',
         faq2: 'Do you offer guided tours?',
         faq2Answer: 'Yes, we offer guided tours at your convenience. Contact us to schedule an appointment.',
         faq3: 'Can we rent the space for events?',
@@ -516,7 +547,7 @@ const translations = {
         newsletterText: 'Subscribe to receive our special offers and news.',
         newsletterPlaceholder: 'Your email',
         subscribeButton: 'Subscribe',
-        copyright: '© 2024 LOFT Work Lounge. All rights reserved.',
+        copyright: '© 2026 LOFT Work Lounge. All rights reserved.',
         
         // Map Section
         locationTitle: 'Our Location',
@@ -612,8 +643,7 @@ const translations = {
         contactSubtitle: 'نحن هنا لاستجابة لاستفساراتكم ومساعدتكم في البدء.',
         contactInfo: 'معلومات الاتصال',
         address: '1 شارع الأمير المستعد<br>فيس 30010',
-        phone: '+212 5 35 00 00 00',
-        email: 'contact@loftworklounge.ma',
+        email: 'loftworklounge@gmail.com',
         emailLabel: 'البريد الإلكتروني',
         status: 'الحالة',
         hours: 'الساعات',
@@ -630,7 +660,7 @@ const translations = {
         // FAQ Section
         faqTitle: 'الأسئلة الشائعة',
         faq1: 'كيف يمكنني الاتصال بالدعم؟',
-        faq1Answer: 'يمكنك الاتصال بنا عبر الهاتف على +212 5 35 00 00 00 أو عبر البريد الإلكتروني إلى contact@loftworklounge.ma أو عبر النموذج أعلاه.',
+        faq1Answer: 'يمكنك الاتصال بنا عبر البريد الإلكتروني إلى loftworklounge@gmail.com أو عبر النموذج أعلاه.',
         faq2: 'هل تقدمون جولات دقيقة؟',
         faq2Answer: 'نعم، نقدم جولات دقيقة حسب رغبتكم. اتصل بنا لحجز موعد.',
         faq3: 'هل يمكننا إيجار المكان للفعاليات؟',
@@ -648,7 +678,7 @@ const translations = {
         newsletterText: 'اشترك لاستلام العروض الخاصة والأخبار.',
         newsletterPlaceholder: 'بريدك الإلكتروني',
         subscribeButton: 'اشترك',
-        copyright: '© 2024 LOFT Work Lounge. جميع الحقوق محفوظة.',
+        copyright: '© 2026 LOFT Work Lounge. جميع الحقوق محفوظة.',
         
         // Map Section
         locationTitle: 'موقعنا',
@@ -756,8 +786,8 @@ function updateTextContent() {
         if (href === 'gallery.html') link.textContent = t.gallery;
     });
     
-    // Hero section
-    const heroTitle = document.querySelector('.hero-title');
+    // Hero section - only update on homepage (not pricing/contact pages with premium hero)
+    const heroTitle = document.querySelector('.hero-video .hero-title');
     if (heroTitle) heroTitle.textContent = t.heroTitle;
     
     const heroSubtitle = document.querySelector('.hero-subtitle');
@@ -784,12 +814,6 @@ function updateTextContent() {
     if (addressItem) {
         addressItem.querySelector('p').innerHTML = t.address;
         addressItem.querySelector('h4').textContent = t.addressLabel || 'Adresse';
-    }
-    
-    const phoneItem = document.getElementById('contact-phone');
-    if (phoneItem) {
-        phoneItem.querySelector('p').textContent = t.phone;
-        phoneItem.querySelector('h4').textContent = t.phoneLabel || 'Téléphone';
     }
     
     const emailItem = document.getElementById('contact-email');
@@ -1060,21 +1084,10 @@ function updateTextContent() {
 
 function updateOpeningStatus() {
     const t = translations[currentLang];
-    const now = new Date();
-    const day = now.getDay();
-    const hours = now.getHours();
-    const minutes = now.getMinutes();
-    
-    const isOpen = (() => {
-        if (day === 0) return false; // Closed Sunday
-        if (day >= 1 && day <= 5) { // Monday to Friday
-            return (hours > 8 || (hours === 8 && minutes >= 0)) && (hours < 20 || (hours === 20 && minutes === 0));
-        }
-        if (day === 6) { // Saturday
-            return (hours > 9 || (hours === 9 && minutes >= 0)) && (hours < 18 || (hours === 18 && minutes === 0));
-        }
-        return false;
-    })();
+    const hours = new Date().getHours();
+
+    // Ouvert tous les jours de 9h00 à 23h00, comme affiché sur le site
+    const isOpen = hours >= 9 && hours < 23;
     
     const statusElements = document.querySelectorAll('.opening-status');
     statusElements.forEach(element => {
@@ -1156,15 +1169,13 @@ function updateOpeningStatus() {
               });
           }
           
-          // Initialize language from localStorage or default to French
-         const savedLanguage = localStorage.getItem('language');
-         if (savedLanguage && ['fr', 'en', 'ar'].includes(savedLanguage)) {
-             changeLanguage(savedLanguage);
-             if (languageSelect) {
-                 languageSelect.value = savedLanguage;
-             }
-         } else {
+          // Chaque page est déjà écrite dans sa langue (<html lang="...">) :
+          // on garde le texte des pages /ar/ et /en/ au lieu de le remplacer par le français.
+         if (pageLang === 'fr') {
              changeLanguage('fr');
+         } else {
+             currentLang = pageLang;
+             updateOpeningStatus();
          }
      }
     

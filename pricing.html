@@ -10,9 +10,23 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive-fixes.css">
-
+<style>
+body::before {
+    content: "7J/7";
+    position: fixed;
+    bottom: 2%;
+    right: -2%;
+    font-family: 'Syne', sans-serif;
+    font-size: 28vw;
+    font-weight: 800;
+    color: rgba(212, 175, 55, 0.02);
+    z-index: -1;
+    pointer-events: none;
+    letter-spacing: -10px;
+}
+</style>
 </head>
-<body>
+<body class="page-minimal-hero">
     <!-- Navigation -->
     <header class="header-wrapper">
         <div class="header-container">
@@ -79,11 +93,9 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="overlay"></div>
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title animate-fade-up">Nos Tarifs</h1>
-                <p class="hero-subtitle animate-fade-up" style="animation-delay: 0.2s;">Des plans adaptes a vos besoins de travail et de productivite.</p>
-            </div>
+        <div class="hero-content">
+            <span class="badge-dispo">Tarifs</span>
+            <h1 class="hero-title">Des Tarifs Simples et Transparents</h1>
         </div>
     </section>
 
@@ -112,7 +124,7 @@
                     <div class="price" style="font-family: 'Space Grotesk', sans-serif; font-size: 2.5rem; font-weight: 700; color: #1F3D2B; margin-bottom: 4px;">30 DH</div>
                     <p class="duration" style="font-size: 0.95rem; color: #333; opacity: 0.7; margin-bottom: 20px;">Toute la journee</p>
                     <ul class="features-list" style="list-style: none; padding: 0; margin: 0 0 24px; text-align: left;">
-                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Tout ce qui est inclus</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Tout ce qui est inclus en demi-journee</li>
                         <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Acces toute la journee</li>
                         <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Wi-Fi haute vitesse</li>
                         <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Climatisation</li>
@@ -163,7 +175,7 @@
                     <div class="feature-icon">
                         <i class="fas fa-coffee"></i>
                     </div>
-                    <h3>Boissons Incluses</h3>
+                    <h3>Boissons Disponibles</h3>
                     <p>Cafe, the et eau minerale (service payable)</p>
                 </div>
                 <div class="feature-card scroll-animate">
@@ -177,59 +189,13 @@
         </div>
     </section>
 
-    <!-- FAQ Section -->
-    <section class="faq-section">
-        <div class="container">
-            <h2 class="section-title scroll-animate">Questions Frequentes</h2>
-            <div class="faq-container">
-                <div class="faq-item scroll-animate">
-                    <div class="faq-question">
-                        <span>Faut-il reserver a l'avance ?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Nous recommandons de reserver a l'avance pour garantir votre place, surtout pendant les periodes de pointe.
-                    </div>
-                </div>
-                <div class="faq-item scroll-animate">
-                    <div class="faq-question">
-                        <span>Peut-on venir sans reservation ?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Oui, mais les places sont limitees et ne sont pas garanties si vous arrivez sans reservation.
-                    </div>
-                </div>
-                <div class="faq-item scroll-animate">
-                    <div class="faq-question">
-                        <span>Les boissons sont-elles incluses ?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Les tarifs de location incluent l'eau. Cafe et the sont disponibles en option payante.
-                    </div>
-                </div>
-                <div class="faq-item scroll-animate">
-                    <div class="faq-question">
-                        <span>Y a-t-il un parking ?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Oui, nous avons un parking prive pour les clients. L'entree se trouve au niveau du hall principal.
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- CTA Section -->
     <section class="cta">
-        <div class="container">
-            <h2 class="scroll-animate">Pret a travailler dans un espace premium ?</h2>
-            <p class="scroll-animate">Reservez votre espace des maintenant et rejoignez la communaute LOFT.</p>
-            <div class="cta-buttons scroll-animate">
-                <a href="reservation.html" class="btn btn-primary">Reserver Maintenant</a>
-                <a href="contact.html" class="btn btn-outline">Nous Contacter</a>
+        <div class="cta-container">
+            <div class="cta-content">
+                <h2>Découvrez Loft Work Lounge</h2>
+                <p>Un espace de coworking moderne, élégant et inspirant, conçu pour les professionnels, entrepreneurs et créateurs à Fès.</p>
+                <a href="contact.html" class="btn btn-cta">Nous contacter</a>
             </div>
         </div>
     </section>
@@ -264,12 +230,8 @@
                             <span>1 avenue Prince Heritier<br>Fes 30010, Maroc</span>
                         </li>
                         <li>
-                            <i class="fas fa-phone"></i>
-                            <span>+212 5 35 00 00 00</span>
-                        </li>
-                        <li>
                             <i class="fas fa-envelope"></i>
-                            <span>contact@loftworklounge.ma</span>
+                            <span>loftworklounge@gmail.com</span>
                         </li>
                     </ul>
                 </div>
@@ -284,6 +246,7 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 LOFT Work Lounge. Tous droits reserves.</p>
+                <p class="signature">Architecture & Code by R. Elfallous (Engineering Student)</p>
             </div>
         </div>
     </footer>

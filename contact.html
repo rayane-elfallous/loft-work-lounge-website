@@ -10,9 +10,23 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive-fixes.css">
-
+<style>
+body::before {
+    content: "7J/7";
+    position: fixed;
+    bottom: 2%;
+    right: -2%;
+    font-family: 'Syne', sans-serif;
+    font-size: 28vw;
+    font-weight: 800;
+    color: rgba(212, 175, 55, 0.02);
+    z-index: -1;
+    pointer-events: none;
+    letter-spacing: -10px;
+}
+</style>
 </head>
-<body>
+<body class="page-minimal-hero">
     <!-- Navigation -->
     <header class="header-wrapper">
         <div class="header-container">
@@ -76,14 +90,12 @@
         </div>
     </div>
 
-    <!-- Hero Section -->
+<!-- Hero Section -->
     <section class="hero">
         <div class="overlay"></div>
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title animate-fade-up">Contactez-Nous</h1>
-                <p class="hero-subtitle animate-fade-up" style="animation-delay: 0.2s;">Nous sommes là pour répondre à vos questions et vous aider à démarrer.</p>
-            </div>
+        <div class="hero-content">
+            <span class="badge-dispo">Contact</span>
+            <h1 class="hero-title">Contactez-Nous</h1>
         </div>
     </section>
 
@@ -101,18 +113,11 @@
                                 <p>1 avenue le prince héritier<br>Fès 30010</p>
                             </div>
                         </div>
-                        <div class="contact-item" id="contact-phone">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Téléphone</h4>
-                                <p>+212 5 35 00 00 00</p>
-                            </div>
-                        </div>
                         <div class="contact-item" id="contact-email">
                             <i class="fas fa-envelope"></i>
                             <div>
                                 <h4>Email</h4>
-                                <p>contact@loftworklounge.ma</p>
+                                <p>loftworklounge@gmail.com</p>
                             </div>
                         </div>
                         <div class="contact-item" id="contact-status">
@@ -263,42 +268,6 @@
         }
     </style>
 
-    <!-- FAQ Section -->
-    <section class="faq-section">
-        <div class="container">
-            <h2 class="section-title scroll-animate">Questions Fréquentes</h2>
-            <div class="faq-container">
-                <div class="faq-item scroll-animate">
-                    <div class="faq-question">
-                        <span>Comment puis-je contacter le support ?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Vous pouvez nous contacter par téléphone au +212 5 35 00 00 00, par email à contact@loftworklounge.ma ou via le formulaire ci-dessus.
-                    </div>
-                </div>
-                <div class="faq-item scroll-animate">
-                    <div class="faq-question">
-                        <span>Est-ce que vous offrez des visites guidées ?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Oui, nous offrons des visites guidées à votre convenance. Contactez-nous pour réserver un rendez-vous.
-                    </div>
-                </div>
-                <div class="faq-item scroll-animate">
-                    <div class="faq-question">
-                        <span>Peut-on louer l'espace pour des événements ?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Oui, nous louons l'espace pour des événements comme des conférences, des ateliers et des réunions. Contactez-nous pour plus de détails.
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- CTA Section -->
     <section class="cta">
         <div class="cta-container">
@@ -340,12 +309,8 @@
                             <span>1 avenue Prince Héritier<br>Fès 30010, Maroc</span>
                         </li>
                         <li>
-                            <i class="fas fa-phone"></i>
-                            <span>+212 5 35 00 00 00</span>
-                        </li>
-                        <li>
                             <i class="fas fa-envelope"></i>
-                            <span>contact@loftworklounge.ma</span>
+                            <span>loftworklounge@gmail.com</span>
                         </li>
                     </ul>
                 </div>
@@ -368,6 +333,7 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 LOFT Work Lounge. Tous droits réservés.</p>
+                <p class="signature">Architecture & Code by R. Elfallous (Engineering Student)</p>
             </div>
         </div>
     </footer>

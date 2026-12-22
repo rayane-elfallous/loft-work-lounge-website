@@ -10,8 +10,23 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive-fixes.css">
+<style>
+body::before {
+    content: "7J/7";
+    position: fixed;
+    bottom: 2%;
+    right: -2%;
+    font-family: 'Syne', sans-serif;
+    font-size: 28vw;
+    font-weight: 800;
+    color: rgba(212, 175, 55, 0.02);
+    z-index: -1;
+    pointer-events: none;
+    letter-spacing: -10px;
+}
+</style>
 </head>
-<body>
+<body class="page-minimal-hero">
     <!-- Navigation -->
     <header class="header-wrapper">
         <div class="header-container">
@@ -78,11 +93,9 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="overlay"></div>
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title animate-fade-up">Our Pricing</h1>
-                <p class="hero-subtitle animate-fade-up" style="animation-delay: 0.2s;">Plans tailored to your work and productivity needs.</p>
-            </div>
+        <div class="hero-content">
+            <span class="badge-dispo">Pricing</span>
+            <h1 class="hero-title">Simple, Transparent Pricing</h1>
         </div>
     </section>
 
@@ -111,7 +124,7 @@
                     <div class="price" style="font-family: 'Space Grotesk', sans-serif; font-size: 3rem; font-weight: 700; color: #1F3D2B; margin-bottom: 4px;">30 DH</div>
                     <p class="duration" style="font-size: 0.95rem; color: #333; opacity: 0.7; margin-bottom: 20px;">All day long</p>
                     <ul class="features-list" style="list-style: none; padding: 0; margin: 0 0 24px; text-align: left;">
-                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Everything included</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Everything in the half-day</li>
                         <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> All-day access</li>
                         <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> High-speed Wi-Fi</li>
                         <li style="padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 0.9rem;"><i class="fas fa-check" style="color: #1F3D2B; margin-right: 10px;"></i> Air conditioning</li>
@@ -162,7 +175,7 @@
                     <div class="feature-icon">
                         <i class="fas fa-coffee"></i>
                     </div>
-                    <h3>Drinks Included</h3>
+                    <h3>Drinks Available</h3>
                     <p>Coffee, tea and mineral water (paid service)</p>
                 </div>
                 <div class="feature-card scroll-animate">
@@ -176,39 +189,12 @@
         </div>
     </section>
 
-    <!-- FAQ Section -->
-    <section class="faq-section" style="padding: 80px 20px; background: #fff;">
-        <div class="container">
-            <h2 class="section-title" style="text-align: center; font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.6rem, 3vw, 2.4rem); color: #1F3D2B; margin-bottom: 12px;">Frequently Asked Questions</h2>
-            <p style="text-align: center; color: #333; opacity: 0.8; max-width: 500px; margin: 0 auto 45px;">Find answers to the most common questions about our services.</p>
-            
-            <div class="faq-grid" style="max-width: 800px; margin: 0 auto;">
-                <div class="faq-item" style="background: #FAF7F0; border-radius: 12px; padding: 24px; margin-bottom: 16px;">
-                    <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; color: #1F3D2B; margin-bottom: 10px;">Can I cancel or modify my reservation?</h3>
-                    <p style="color: #333; opacity: 0.85; line-height: 1.6;">Yes, you can modify or cancel your reservation online. Please note that modification is a paid service.</p>
-                </div>
-                <div class="faq-item" style="background: #FAF7F0; border-radius: 12px; padding: 24px; margin-bottom: 16px;">
-                    <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; color: #1F3D2B; margin-bottom: 10px;">Are drinks included in the price?</h3>
-                    <p style="color: #333; opacity: 0.85; line-height: 1.6;">Drinks are not included in the workspace pricing. You can order from our menu of coffees, teas and other beverages.</p>
-                </div>
-                <div class="faq-item" style="background: #FAF7F0; border-radius: 12px; padding: 24px; margin-bottom: 16px;">
-                    <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; color: #1F3D2B; margin-bottom: 10px;">What are the opening hours?</h3>
-                    <p style="color: #333; opacity: 0.85; line-height: 1.6;">We are open every day from 9am to 11pm, including weekends and holidays.</p>
-                </div>
-                <div class="faq-item" style="background: #FAF7F0; border-radius: 12px; padding: 24px; margin-bottom: 16px;">
-                    <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; color: #1F3D2B; margin-bottom: 10px;">Is there parking available?</h3>
-                    <p style="color: #333; opacity: 0.85; line-height: 1.6;">Yes, there is public parking available near our location. Street parking is also available.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- CTA Section -->
     <section class="cta">
         <div class="cta-container">
             <div class="cta-content">
-                <h2>Ready to work in style?</h2>
-                <p>Book your workspace today and discover the LOFT Work Lounge experience.</p>
+                <h2>Discover Loft Work Lounge</h2>
+                <p>A modern, elegant and inspiring coworking space designed for professionals, entrepreneurs and creators in Fes.</p>
                 <a href="contact.html" class="btn btn-cta">Contact Us</a>
             </div>
         </div>
@@ -244,12 +230,8 @@
                             <span>1 Prince Héritier Avenue<br>Fes 30010, Morocco</span>
                         </li>
                         <li>
-                            <i class="fas fa-phone"></i>
-                            <span>+212 5 35 00 00 00</span>
-                        </li>
-                        <li>
                             <i class="fas fa-envelope"></i>
-                            <span>contact@loftworklounge.ma</span>
+                            <span>loftworklounge@gmail.com</span>
                         </li>
                     </ul>
                 </div>
@@ -272,6 +254,7 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 LOFT Work Lounge. All rights reserved.</p>
+                <p class="signature">Architecture & Code by R. Elfallous (Engineering Student)</p>
             </div>
         </div>
     </footer>

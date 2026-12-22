@@ -10,8 +10,23 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive-fixes.css">
+<style>
+body::before {
+    content: "7J/7";
+    position: fixed;
+    bottom: 2%;
+    right: -2%;
+    font-family: 'Syne', sans-serif;
+    font-size: 28vw;
+    font-weight: 800;
+    color: rgba(212, 175, 55, 0.02);
+    z-index: -1;
+    pointer-events: none;
+    letter-spacing: -10px;
+}
+</style>
 </head>
-<body>
+<body class="page-minimal-hero">
     <!-- Navigation -->
     <header class="header-wrapper">
         <div class="header-container">
@@ -78,11 +93,9 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="overlay"></div>
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title animate-fade-up">Contact Us</h1>
-                <p class="hero-subtitle animate-fade-up" style="animation-delay: 0.2s;">We are here to answer your questions and help you get started.</p>
-            </div>
+        <div class="hero-content">
+            <span class="badge-dispo">Contact</span>
+            <h1 class="hero-title">Get In Touch</h1>
         </div>
     </section>
 
@@ -100,18 +113,11 @@
                                 <p>1 Prince Héritier Avenue<br>Fes 30010</p>
                             </div>
                         </div>
-                        <div class="contact-item" id="contact-phone">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Phone</h4>
-                                <p>+212 5 35 00 00 00</p>
-                            </div>
-                        </div>
                         <div class="contact-item" id="contact-email">
                             <i class="fas fa-envelope"></i>
                             <div>
                                 <h4>Email</h4>
-                                <p>contact@loftworklounge.ma</p>
+                                <p>loftworklounge@gmail.com</p>
                             </div>
                         </div>
                         <div class="contact-item" id="contact-status">
@@ -270,12 +276,8 @@
                             <span>1 Prince Héritier Avenue<br>Fes 30010, Morocco</span>
                         </li>
                         <li>
-                            <i class="fas fa-phone"></i>
-                            <span>+212 5 35 00 00 00</span>
-                        </li>
-                        <li>
                             <i class="fas fa-envelope"></i>
-                            <span>contact@loftworklounge.ma</span>
+                            <span>loftworklounge@gmail.com</span>
                         </li>
                     </ul>
                 </div>
@@ -298,6 +300,7 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 LOFT Work Lounge. All rights reserved.</p>
+                <p class="signature">Architecture & Code by R. Elfallous (Engineering Student)</p>
             </div>
         </div>
     </footer>
