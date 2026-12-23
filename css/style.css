@@ -205,10 +205,6 @@ html[lang="ar"] .form-select {
 }
 
 /* FAQ RTL */
-html[lang="ar"] .faq-question {
-    flex-direction: row-reverse;
-}
-
 html[lang="ar"] .faq-question i {
     margin-right: 15px;
     margin-left: 0;

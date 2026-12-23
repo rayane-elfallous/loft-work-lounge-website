@@ -626,7 +626,7 @@ const translations = {
         // Navbar
         home: 'الرئيسية',
         prices: 'الأسعار',
-        about: 'عن нас',
+        about: 'من نحن',
         contact: 'اتصل بنا',
         services: 'الخدمات',
         reservation: 'الحجز',
@@ -685,7 +685,7 @@ const translations = {
         locationAddress: '1 شارع الأمير المستعد، فيس 30010، المغرب',
         
         // About Section
-        aboutTitle: 'عن нас',
+        aboutTitle: 'من نحن',
         aboutSubtitle: 'مكان عمل متعاون في قلب فيس',
         aboutText: 'Loft Work Lounge هو أكثر من مجرد مساحة عمل. إنه مكان ملهم حيث يمكن للمحترفين والرياديين والمبدعين أن يلتقون والتعاون ويتطورون مشاريعهم.',
         
