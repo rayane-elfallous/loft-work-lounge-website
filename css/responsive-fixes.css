@@ -1536,3 +1536,10 @@ html[lang="ar"] .lang-links {
         padding: 110px 16px 40px !important;
     }
 }
+
+/* Bandeau centré (FAQ, Réservation) */
+.page-minimal-hero .hero > .container > .hero-content {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center !important;
+}
