@@ -1528,3 +1528,11 @@ html[lang="ar"] .lang-links {
         object-position: center !important;
     }
 }
+
+/* Bandeau compact sur mobile (Tarifs, Contact, FAQ) */
+@media (max-width: 768px) {
+    .page-minimal-hero .hero {
+        min-height: 32vh !important;
+        padding: 110px 16px 40px !important;
+    }
+}

@@ -790,7 +790,7 @@ function updateTextContent() {
     const heroTitle = document.querySelector('.hero-video .hero-title');
     if (heroTitle) heroTitle.textContent = t.heroTitle;
     
-    const heroSubtitle = document.querySelector('.hero-subtitle');
+    const heroSubtitle = document.querySelector('.hero-video .hero-subtitle');
     if (heroSubtitle) heroSubtitle.textContent = t.heroSubtitle;
     
     const heroButtons = document.querySelectorAll('.hero-buttons .btn');
@@ -868,32 +868,15 @@ function updateTextContent() {
     const faqTitle = document.querySelector('.faq-section .section-title');
     if (faqTitle) faqTitle.textContent = t.faqTitle;
     
-    const faq1 = document.querySelector('.faq-item:nth-child(1) .faq-question span');
-    if (faq1) faq1.textContent = t.faq1;
-    
-    const faq1Answer = document.querySelector('.faq-item:nth-child(1) .faq-answer');
-    if (faq1Answer) faq1Answer.textContent = t.faq1Answer;
-    
-    const faq2 = document.querySelector('.faq-item:nth-child(2) .faq-question span');
-    if (faq2) faq2.textContent = t.faq2;
-    
-    const faq2Answer = document.querySelector('.faq-item:nth-child(2) .faq-answer');
-    if (faq2Answer) faq2Answer.textContent = t.faq2Answer;
-    
-    const faq3 = document.querySelector('.faq-item:nth-child(3) .faq-question span');
-    if (faq3) faq3.textContent = t.faq3;
-    
-    const faq3Answer = document.querySelector('.faq-item:nth-child(3) .faq-answer');
-    if (faq3Answer) faq3Answer.textContent = t.faq3Answer;
-    
-    // CTA section
-    const ctaTitle = document.querySelector('.cta h2');
+    // CTA section (la page FAQ garde son propre texte)
+    const cta = document.querySelector('.faq-section') ? null : document.querySelector('.cta');
+    const ctaTitle = cta && cta.querySelector('h2');
     if (ctaTitle) ctaTitle.textContent = t.ctaTitle;
     
-    const ctaText = document.querySelector('.cta p');
+    const ctaText = cta && cta.querySelector('p');
     if (ctaText) ctaText.textContent = t.ctaText;
     
-    const ctaButton = document.querySelector('.cta .btn');
+    const ctaButton = cta && cta.querySelector('.btn');
     if (ctaButton) ctaButton.textContent = t.ctaButton;
     
     // Footer
